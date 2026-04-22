@@ -1,0 +1,7 @@
+ipykernel
+scikit-learn
+pandas
+mysql-connector-python
+psycopg2-binary
+sqlalchemy
+pymongo
